@@ -15,7 +15,7 @@ Users can enter a city name and instantly see temperature, humidity, and weather
 🛠️ Setup Instructions
 
 1. Clone this repository
-   git clone https://github.com/your-username/weather-checker.git
+   git clone https://github.com/your-username/Weather-App.git
    cd weather-checker
 
 
